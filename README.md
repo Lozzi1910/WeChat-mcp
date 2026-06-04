@@ -35,7 +35,7 @@ pip install wx-mcp-server
 或者从源码安装：
 
 ```bash
-git clone https://github.com/jp7454yv4f-sudo/WeChat-mcp.git
+git clone https://github.com/Lozzi1910/WeChat-mcp.git
 cd WeChat-mcp
 pip install -e .
 ```
@@ -113,7 +113,7 @@ MCP Server → Add → Command: wechat-mcp
 
 **购买方式：**
 - 支付宝转账（备注 wx-mcp）或联系微信
-- 商业授权咨询：jp7454yv4f-sudo@users.noreply.github.com
+- 商业授权咨询：Lozzi1910@users.noreply.github.com
 
 ## 📄 许可 License
 
@@ -126,3 +126,13 @@ MCP Server → Add → Command: wechat-mcp
 ## 🧑‍💻 作者 Author
 
 **Lozzi** — built for AI-powered WeChat automation.
+
+## ☕ 支持作者 Support
+
+如果这个项目对你有帮助，欢迎打赏支持开源！
+
+| 方式 | 链接 |
+|------|------|
+| 🌟 **GitHub Sponsors** | [github.com/sponsors/Lozzi1910](https://github.com/sponsors/Lozzi1910) |
+| ☕ **Buy Me a Coffee** | [buymeacoffee.com/Lozzi1910](https://buymeacoffee.com/Lozzi1910) |
+| 💰 **支付宝 / 微信支付** | 联系作者获取收款码 |

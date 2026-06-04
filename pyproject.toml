@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "AGPL-3.0-only"}
 authors = [
-    {name = "Lozzi", email = "jp7454yv4f-sudo@users.noreply.github.com"},
+    {name = "Lozzi", email = "Lozzi1910@users.noreply.github.com"},
 ]
 dependencies = [
     "mcp>=1.0.0",
@@ -16,8 +16,8 @@ dependencies = [
 ]
 
 [project.urls]
-homepage = "https://github.com/jp7454yv4f-sudo/WeChat-mcp"
-repository = "https://github.com/jp7454yv4f-sudo/WeChat-mcp"
+homepage = "https://github.com/Lozzi1910/WeChat-mcp"
+repository = "https://github.com/Lozzi1910/WeChat-mcp"
 
 [project.scripts]
 wechat-mcp = "wechat_mcp.server:main"
